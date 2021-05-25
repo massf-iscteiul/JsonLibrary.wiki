@@ -16,7 +16,7 @@ This is the class that represents all the basic types (strings, booleans, ints) 
 * JNull
 Each of this classes extends the JLeaf class and each have its own toString() method.
 
-## JComposite
+### JComposite
 This is the class that represent all objects that are built with other objects:
 * JArray
 * JObject
