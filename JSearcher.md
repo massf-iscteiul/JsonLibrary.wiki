@@ -1,0 +1,5 @@
+JSearcher is a visitor designed to return what you want given a certain condition for an object you instantiated. This arquitechture is really helpful because it lets you define a new operation without changing the classes of the elements on which it operates.
+
+For this to work you gotta initialize your JSearcher with a condition you want, for example, "object is JString". Nextly, you gotta build your object with JBuilder and since the instantiate function returns a JValue, you can use the method accept right after passing the visitor as an argument. This is how the Visitor Architecture starts. If the object is a JLeaf then the accept method will visit that JLeaf and add the object to a list if it fits the given condition to the visitor. If the object is a Jcomposite then it will also do the same thing as the JLeaf and will aditionally call the accept method for every object it has associated with it in order to visit all the JValues present in the object. By the time this is all finished, you will have at your disposal a list with every object that fits the condition you passed in your visitor.
+
+You have an example on how to do this in JSearcherTest class .
