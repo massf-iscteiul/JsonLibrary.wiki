@@ -6,7 +6,7 @@ First of all, we gotta understand how the models work and how the objects are th
 
 To begin with, we have an Interface called **JValues** that represent every object that can be converted to Json. This interface only has one method that needs to be implemented in order to get the best out of the Visitor Architecture.
 
-Exteding this interface, we have to separate abstract classes, **JLeaf** and **JComposite**.
+Exteding this interface, we have two separate abstract classes, **JLeaf** and **JComposite**.
 
 ### JLeaf
 This is the class that represents all the basic types (strings, booleans, ints) and types that can be passed as null. These types are represented with the following classes:
@@ -14,11 +14,12 @@ This is the class that represents all the basic types (strings, booleans, ints) 
 * JBoolean
 * JNumber
 * JNull
+
 Each of this classes extends the JLeaf class and each have its own toString() method.
 
 ### JComposite
-This is the class that represent all objects that are built with other objects:
+This is the class that represent all objects that can be built with other objects:
 * JArray
-* JObject
+* JObject - This object receives as an argument a list of KeyValuePairs. KeyValuePairs, as its name implies, is a class the represents the pair key-value of a json object, f.e `"key": "value"`. This class is needed because each JLeaf object only has its value associated and can exist without a key to build a valid json. Now when we talk about a JObject, if it isn't empty, we always need to have these pairs surrounded with {}, f.e `{"key": "value"}`, to build a valid json.
 
 
