@@ -1,5 +1,5 @@
 # Everything you need to know about JsonLibrary!
 
-By using this library, you are capable of converting any object you want to Json!
+This is a free to use library that makes you able to convert any object you want to Json!
 
-First of all, we gotta understand how the data models for objects are built.
+Before diving to deep in the library, we gotta understand how the data models for objects are built.
