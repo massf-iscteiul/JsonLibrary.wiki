@@ -5,7 +5,7 @@ In this project you have an example of an UI where the user can interact by givi
 
 This ui is designed using a library called SWT. If you don't have it yet, just right click on the src swt.jar and add that library to your project.
 
-This class uses a Composite Widget called Tree, used to gather all the objects you instantiate using your builder to its respective treeItem, using the private method buildTree.
+This class uses a Composite Widget called Tree, used to gather all the objects you instantiate using your builder to its respective treeItem, using the private method buildTree recursevely.
  
 With this library you have all kinds of stuff that are used to build an ui, like buttons, text boxes, labels, etc... There are also some functions you gotta know of that are useful to be build a responsive interface, for example:
 
