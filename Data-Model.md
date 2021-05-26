@@ -1,4 +1,4 @@
-Firstly, we have an Interface called **JValue** that represent every object that can be converted to Json. This interface only has one method that needs to be implemented in order to get the best out of the Visitor Architecture.
+Firstly, we have an Interface called **JValue** that represents every object that can be converted to Json. This interface only has one method that needs to be implemented in order to get the best out of the Visitor Architecture.
 
 Exteding this interface, we have two separate abstract classes, **JLeaf** and **JComposite**.
 
