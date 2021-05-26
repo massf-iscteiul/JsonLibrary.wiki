@@ -13,5 +13,5 @@ Each of this classes extends the JLeaf class and each have its own toString() me
 
 ### JComposite
 This is the class that represent all objects that can be built with other objects:
-* JArray - This object requires a list of JValues. Its toString() method will return a the toString() of each JValue, separated by commas and surrounded with [], f.e `[1,2,3,4]`.
+* JArray - This object requires a list of JValues. Its toString() method will return the toString() of each JValue, separated by commas and surrounded with [], f.e `[1,2,3,4]`.
 * JObject - This object receives as an argument a list of KeyValuePairs. KeyValuePairs, as its name implies, is a class the represents the pair key-value of a json object, f.e `"key": "value"`. This class is needed because each JValue object can exist without a key to build a valid json alone. Now when we talk about a JObject, if it isn't empty, we always need to have these pairs surrounded with {}, f.e `{"key": "value"}`, to build a valid json.
